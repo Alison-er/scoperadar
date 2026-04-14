@@ -1,0 +1,10 @@
+streamlit==1.56.0
+pandas
+plotly
+openpyxl
+python-dotenv
+openai
+matplotlib
+pymupdf
+python-docx
+xlsxwriter

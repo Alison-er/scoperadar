@@ -1,0 +1,16 @@
+项目编号,验收轮次,延迟天数,争议项数,验收结果
+P001,1,10,5,failed
+P001,2,8,3,failed
+P001,3,4,1,passed
+P002,1,0,0,passed
+P003,1,12,6,failed
+P003,2,10,4,failed
+P004,1,5,2,failed
+P004,2,0,0,passed
+P005,1,15,8,failed
+P005,2,12,5,failed
+P006,1,0,0,passed
+P007,1,8,4,failed
+P007,2,6,2,failed
+P008,1,3,1,failed
+P008,2,0,0,passed
